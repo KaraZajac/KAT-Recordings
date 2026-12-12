@@ -1,0 +1,14 @@
+Filetype: Flipper SubGhz Key File
+Version: 1
+Frequency: 433920000
+Preset: FuriHalSubGhzPresetOok650Async
+Protocol: Fiat V1
+Bit: 102
+Key: DA 94 E7 2B 46 DC 2F FF
+Raw: 00 01 DA 94 E7 2B 15 5D 1B 70 BF FE E0
+Hop: 1188835327
+XOR: 224
+Tail Bits: 2
+Serial: 3667191595
+Btn: 1
+Cnt: 343
