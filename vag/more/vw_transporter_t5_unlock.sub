@@ -1,0 +1,13 @@
+Filetype: Flipper SubGhz Key File
+Version: 1
+Frequency: 434420000
+Preset: FuriHalSubGhzPresetOok650Async
+Protocol: VAG
+Bit: 80
+Key: 00 94 79 83 C7 78 88 0D
+Serial: 3806834357
+Btn: 1
+Cnt: 21371
+Type: 2
+KeyIdx: 255
+Key2: 00 00 00 00 00 00 E8 1C
